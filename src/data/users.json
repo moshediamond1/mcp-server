@@ -1,0 +1,33 @@
+[
+  {
+    "name": "John Doe",
+    "email": "k2yqH@example.com",
+    "address": "password123",
+    "phone": "password123"
+  },
+  {
+    "name": "Jane Doe",
+    "email": "k2yqH@example.com",
+    "address": "password123",
+    "phone": "password123"
+  },
+  {
+    "name": "Bob Smith",
+    "email": "k2yqH@example.com",
+    "address": "password123",
+    "phone": "password123"
+  },
+  {
+    "name": "Alice Johnson",
+    "email": "k2yqH@example.com",
+    "address": "password123",
+    "phone": "password123"
+  },
+  {
+    "id": 5,
+    "name": "moshe",
+    "email": "m@m.com",
+    "address": "beni brak",
+    "phone": "0555666555"
+  }
+]
